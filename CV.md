@@ -38,7 +38,7 @@ Graduate Instructor in English, 2010-2014.
 
 "Small But Ripening." Forthcoming in *The Center for Humans and Nature Digital.*
 
-"Coon Creek." Forthcoming in *The New Territory,* 2026.
+["Coon Creek: Open to the Public." *The New Territory 20: Living Archives,* 2026.](https://shop.newterritorymag.com/products/issue-20)
 
 ["Elizabeth Barrett Browning’s *Sonnets from the Portuguese,*" *Local Culture* 8.2 (2026).](https://www.frontporchrepublic.com/local-culture-archives/) 
 
@@ -88,7 +88,7 @@ Graduate Instructor in English, 2010-2014.
 
 ### Flash Essays / Prose Poems
 
-"The Color of the Country." Forthcoming in *Reject.*
+["The Color of the Country." *Reject* 1 (December 2026)](https://www.rejectmag.net/stories/the-color-of-the-country).
 
 ["Lauds," *Mere Orthodoxy.* 27 June 2025](https://mereorthodoxy.com/lauds).
 

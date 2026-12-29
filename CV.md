@@ -44,6 +44,8 @@ Graduate Instructor in English, 2010-2014.
 
 ["On My Roof." *Front Porch Republic,* 26 June 2026](https://www.frontporchrepublic.com/2026/06/on-my-roof/).
 
+> [Honorable Mention, Eliot Awards for excellence in essay writing 2026](https://mereorthodoxy.com/eliot-awards-2026/)
+
 ["Literary Landscapes: Ted Kooser's Seward County, NE."](https://newterritorymag.com/literary-landscapes/ted-kooser-seward-county-nebraska/) *The New Territory,* 22 December 2020. Reprinted in *Lingering Inland: A Literary Tour of the Midwest,* U of Illinois P, 2025. 
 
 > [Gold medal winner, Humanities category, Midwest Book Awards 2026](https://www.mipa.org/midwest-book-awards/2026-finalists/). 

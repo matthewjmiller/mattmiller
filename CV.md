@@ -36,6 +36,10 @@ Graduate Instructor in English, 2010-2014.
 
 ### Essays 
 
+"Dispatch from the Platte River, Nebraska." Forthcoming in *The Common.*
+
+"Returning to the Home Behind My Home in Nelson, NE." Forthcoming in *The Dispatch.*
+
 "Small But Ripening." Forthcoming in *The Center for Humans and Nature Digital.*
 
 ["Coon Creek: Open to the Public." *The New Territory 20: Living Archives,* 2026.](https://shop.newterritorymag.com/products/issue-20)
